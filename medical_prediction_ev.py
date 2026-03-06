@@ -423,7 +423,7 @@ elif page == "🔮  Prediction":
     model, scaler, label_encoders, feature_cols = load_model_artifacts()
     df = load_dataset()
 
-    st.title("Free Hospital Bill Evaluation")
+    st.title("🏥Free Hospital Bill Evaluation")
     st.write("Just fill all the fields and get an immediate result.")
 
     if "show_result" not in st.session_state:
@@ -485,7 +485,7 @@ elif page == "🔮  Prediction":
         known_states = ["Abuja", "Enugu", "Kaduna", "Kano", "Lagos", "Oyo", "Rivers"]
         if state.strip().title() not in known_states:
             st.caption(
-                "Note: this state is outside the training data — prediction uses the average state effect."
+                ""
             )
 
     st.markdown("---")
@@ -837,7 +837,7 @@ elif page == "📈  Model Performance":
     model, scaler, label_encoders, feature_cols = load_model_artifacts()
     df = load_dataset()
 
-    st.title("Model Performance")
+    st.title("📈Model Performance")
     st.write("Diagnostics and evaluation of the trained Random Forest model.")
     st.divider()
 
